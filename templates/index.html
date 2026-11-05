@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ürün Sorgulama</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="sayfa">
+    <h1>Barkod ile ürün sorgula</h1>
+    <p class="aciklama">Barkod numarasını yazın; ürün bilgileri veritabanından getirilir.</p>
+
+    <form id="sorgu-formu" class="sorgu" novalidate>
+      <label for="barkod">Barkod numarası</label>
+      <div class="satir">
+        <input id="barkod" name="barkod" type="text" inputmode="numeric"
+               autocomplete="off" placeholder="Örn. 0012345678905">
+        <button id="sorgula" type="submit">Sorgula</button>
+      </div>
+    </form>
+
+    <section id="sonuc" class="sonuc" aria-live="polite" hidden></section>
+  </main>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
