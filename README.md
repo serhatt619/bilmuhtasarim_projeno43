@@ -12,5 +12,4 @@ Okıyıcı, ürün etiketlerindeki barkod bilgisini kullanarak ürün bilgilerin
 4. Ürün bulunursa bilgileri kullanıcıya gösterilir; bulunamazsa uyarı verilir.
 5. Sorgulama sonucu geçmiş kayıtlarına eklenir.
 
-> **Geliştirme durumu:** Bu şema hedeflenen sistem akışını göstermektedir. Kamera ile barkod okuma, API ve veritabanı entegrasyonları geliştirme aşamalarında tamamlanacaktır.
  
