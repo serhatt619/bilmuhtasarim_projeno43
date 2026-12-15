@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "okiyici-camera"
+version = "1.1.0"
+requires-python = ">=3.10"
+description = "Android camera control assets for Okıyıcı's Flet build"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["flutter", "flutter.okiyici_camera"]
+
+[tool.setuptools.package-data]
+"flutter.okiyici_camera" = ["pubspec.yaml", "lib/*.dart"]

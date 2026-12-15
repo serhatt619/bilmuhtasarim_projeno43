@@ -1,0 +1,31 @@
+[project]
+name = "okiyici"
+version = "1.4.1"
+description = "Yerel ağda ortak barkod sorgulama ve stok yönetimi"
+requires-python = ">=3.10"
+dependencies = ["flet==0.28.3"]
+
+[tool.flet]
+product = "Okıyıcı"
+org = "com.okiyici"
+bundle_id = "com.okiyici.app"
+build_number = 8
+app.path = "src"
+
+[tool.flet.android]
+min_sdk_version = 23
+target_sdk_version = 35
+dependencies = ["okiyici-camera==1.1.0"]
+
+[tool.flet.android.permission]
+"android.permission.INTERNET" = true
+"android.permission.CAMERA" = true
+
+[tool.flet.android.feature]
+"android.hardware.camera" = false
+"android.hardware.camera.autofocus" = false
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]
+

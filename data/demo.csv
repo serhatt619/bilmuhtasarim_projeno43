@@ -1,0 +1,5 @@
+barcode,name,brand,category,price,description,manufacturer,country
+00000001,Örnek yulaf,Demo,Temel gıda,49.90,Sentetik test kaydı,,
+00000002,Örnek elma suyu,Demo,İçecek,25.50,Sentetik test kaydı,,
+00000003,Örnek yoğurt,Demo,Süt ürünleri,,Sentetik test kaydı,,
+
