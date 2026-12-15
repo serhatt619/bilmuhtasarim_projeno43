@@ -1,0 +1,4 @@
+-r requirements.txt
+flet-cli==0.28.3
+flet-desktop==0.28.3
+pytest==8.4.2

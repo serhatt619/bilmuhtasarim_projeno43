@@ -1,0 +1,14 @@
+name: okiyici_camera
+description: Android camera scanner for Okıyıcı
+version: 1.1.0
+publish_to: none
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+  flutter: '>=3.22.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flet: 0.28.3
+  mobile_scanner: 6.0.10
